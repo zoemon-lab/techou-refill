@@ -1,0 +1,27 @@
+{
+  "name": "テチョウリフィル｜手帳リフィルを作って印刷",
+  "short_name": "テチョウリフィル",
+  "description": "A5・バイブル・ミニ6などのシステム手帳と、B5・A4のバインダー用のリフィルを作って印刷します。週案（1〜6時間目）、月間、1日、やること、名簿チェック、方眼など11種類。日付と祝日は自動、時間割を入れれば週案に教科が入ります。A4に並べ",
+  "id": "/techou-refill/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#78350f",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
